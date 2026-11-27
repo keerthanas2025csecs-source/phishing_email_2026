@@ -1,0 +1,21 @@
+email,label
+"Congratulations! You won a lottery. Click here to claim your prize.",Phishing
+"Your bank account is blocked. Verify your details immediately.",Phishing
+"Click this link to update your password and avoid account suspension.",Phishing
+"Urgent! Your account has suspicious activity. Login now.",Phishing
+"You have won a free gift. Claim your reward today.",Phishing
+"Your payment failed. Click here to update your payment information.",Phishing
+"Verify your account immediately to prevent suspension.",Phishing
+"Congratulations! You are selected for a cash prize.",Phishing
+"Your package is waiting. Pay the delivery fee using this link.",Phishing
+"Reset your password immediately using this suspicious link.",Phishing
+"Hello, your meeting is scheduled for tomorrow at 10 AM.",Safe
+"Your assignment has been successfully submitted.",Safe
+"Thank you for attending our meeting today.",Safe
+"Your monthly electricity bill is available.",Safe
+"Please find the project report attached.",Safe
+"Your order has been successfully delivered.",Safe
+"Your interview is scheduled for Monday.",Safe
+"Happy birthday! Hope you have a wonderful day.",Safe
+"Your appointment confirmation is attached.",Safe
+"Please review the documents before tomorrow's meeting.",Safe
